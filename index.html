@@ -1,0 +1,1455 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avrupa Maceram 🌸 | Büyük Benelüx - Paris - Almanya Turu</title>
+    <meta name="description" content="Büyük Benelüx - Paris - Almanya turu için kapsamlı seyahat rehberi. Helal restoranlar, tarihi yerler, ulaşım bilgileri ve daha fazlası.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Floating particles -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">✈️</span>
+                <span>Avrupa Maceram</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#program" onclick="closeMenu()">Program</a></li>
+                <li><a href="#sehirler" onclick="closeMenu()">Şehirler</a></li>
+                <li><a href="#yemek" onclick="closeMenu()">Helal Yemek</a></li>
+                <li><a href="#market" onclick="closeMenu()">Market</a></li>
+                <li><a href="#ulasim" onclick="closeMenu()">Ulaşım</a></li>
+                <li><a href="#ipuclari" onclick="closeMenu()">İpuçları</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" onclick="toggleMenu()">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge animate-fade-in">🌹 Sana Özel Seyahat Rehberi</div>
+            <h1 class="hero-title animate-slide-up">
+                Büyük <span class="gradient-text">Avrupa</span> Maceran
+            </h1>
+            <p class="hero-subtitle animate-slide-up delay-1">
+                Amsterdam · Brügge · Brüksel · Paris · Lüksemburg · Düsseldorf
+            </p>
+            <div class="hero-dates animate-slide-up delay-2">
+                <div class="date-badge">📅 12 Temmuz – 19 Temmuz 2026</div>
+                <div class="date-badge">🌍 5 Ülke · 8 Gün</div>
+                <div class="date-badge">💕 İyi Tatiller Canım!</div>
+            </div>
+            <div class="hero-cta animate-slide-up delay-3">
+                <a href="#program" class="btn btn-primary">Tur Programı →</a>
+                <a href="#yemek" class="btn btn-outline">Helal Yemek 🍽️</a>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-dot"></div>
+        </div>
+    </section>
+
+    <!-- Quick Info Cards -->
+    <section class="quick-info">
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-card" id="info-gun">
+                    <div class="info-icon">🗓️</div>
+                    <div class="info-number">8</div>
+                    <div class="info-label">Gün</div>
+                </div>
+                <div class="info-card" id="info-ulke">
+                    <div class="info-icon">🌍</div>
+                    <div class="info-number">5</div>
+                    <div class="info-label">Ülke</div>
+                </div>
+                <div class="info-card" id="info-sehir">
+                    <div class="info-icon">🏛️</div>
+                    <div class="info-number">6</div>
+                    <div class="info-label">Şehir</div>
+                </div>
+                <div class="info-card" id="info-helal">
+                    <div class="info-icon">🍖</div>
+                    <div class="info-number">20+</div>
+                    <div class="info-label">Helal Restoran</div>
+                </div>
+                <div class="info-card" id="info-tarihi">
+                    <div class="info-icon">🏰</div>
+                    <div class="info-number">30+</div>
+                    <div class="info-label">Tarihi Yer</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tour Program -->
+    <section class="section" id="program">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">📋 Tur Takvimi</span>
+                <h2 class="section-title">Günlük Program</h2>
+                <p class="section-desc">8 günlük Avrupa turu boyunca seni neler bekliyor?</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item" data-day="1">
+                    <div class="timeline-dot">1</div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-date">12 Temmuz Cumartesi</div>
+                            <div class="timeline-cities">
+                                <span class="city-tag">🇩🇪 Düsseldorf</span>
+                                <span class="city-tag">🇳🇱 Amsterdam</span>
+                            </div>
+                        </div>
+                        <h3 class="timeline-title">İstanbul → Düsseldorf → Amsterdam</h3>
+                        <div class="timeline-body">
+                            <div class="timeline-steps">
+                                <div class="step">
+                                    <span class="step-icon">⏰</span>
+                                    <span><strong>10:00</strong> – Sabiha Gökçen Havalimanı buluşma (Ajet Havayolları kontuarı)</span>
+                                </div>
+                                <div class="step">
+                                    <span class="step-icon">✈️</span>
+                                    <span><strong>13:15</strong> – Düsseldorf uçuşu</span>
+                                </div>
+                                <div class="step">
+                                    <span class="step-icon">🛬</span>
+                                    <span><strong>15:45</strong> – Düsseldorf'a varış (yerel saat)</span>
+                                </div>
+                                <div class="step">
+                                    <span class="step-icon">🚌</span>
+                                    <span>Düsseldorf panoramik şehir turu (Rheinturm, Königsallee, Hofgarten)</span>
+                                </div>
+                                <div class="step">
+                                    <span class="step-icon">🚢</span>
+                                    <span>Ekstra: Amsterdam tekne turu (25€) – Amstel nehri üzerinde</span>
+                                </div>
+                                <div class="step">
+                                    <span class="step-icon">🏨</span>
+                                    <span>Amsterdam otelinde geceleme</span>
+                                </div>
+                            </div>
+                            <div class="pro-tip">
+                                <span class="pro-icon">💡</span>
+                                <span>Uçakta önceden yemek sipariş et ya da Sabiha Gökçen'de ye, yolda duraksamamak için!</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-day="2">
+                    <div class="timeline-dot">2</div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-date">13 Temmuz Pazar</div>
+                            <div class="timeline-cities">
+                                <span class="city-tag">🇳🇱 Amsterdam</span>
+                            </div>
+                        </div>
+                        <h3 class="timeline-title">Amsterdam – Serbest Gün</h3>
+                        <div class="timeline-body">
+                            <div class="timeline-steps">
+                                <div class="step">
+                                    <span class="step-icon">🍳</span>
+                                    <span>Otelde kahvaltı</span>
+                                </div>
+                                <div class="step">
+                                    <span class="step-icon">🌷</span>
+                                    <span>Ekstra: Muhteşem Hollanda turu (85€) – Marken adası + Volendam + Zaanse Schans</span>
+                                </div>
+                                <div class="step">
+                                    <span class="step-icon">🧀</span>
+                                    <span>Volendam'da peynir ve deniz ürünleri tadımı</span>
+                                </div>
+                                <div class="step">
+                                    <span class="step-icon">⚙️</span>
+                                    <span>Zaanse Schans'ta tarihi yel değirmenleri</span>
+                                </div>
+                                <div class="step">
+                                    <span class="step-icon">🏨</span>
+                                    <span>Amsterdam otelinde geceleme</span>
+                                </div>
+                            </div>
+                            <div class="pro-tip">
+                                <span class="pro-icon">💡</span>
+                                <span>Volendam'da balık sandviçleri yerine Türk lokantasına git, aşağıda listesi var!</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-day="3">
+                    <div class="timeline-dot">3</div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-date">14 Temmuz Pazartesi</div>
+                            <div class="timeline-cities">
+                                <span class="city-tag">🇧🇪 Brügge</span>
+                                <span class="city-tag">🇧🇪 Brüksel</span>
+                            </div>
+                        </div>
+                        <h3 class="timeline-title">Amsterdam → Brügge → Brüksel</h3>
+                        <div class="timeline-body">
+                            <div class="timeline-steps">
+                                <div class="step">
+                                    <span class="step-icon">🍳</span>
+                                    <span>Otelde kahvaltı ve yola çıkış</span>
+                                </div>
+                                <div class="step">
+                                    <span class="step-icon">🏰</span>
+                                    <span>Ekstra: Brügge turu (55€) – UNESCO mirası tarihi kanallar</span>
+                                </div>
+                                <div class="step">
+                                    <span class="step-icon">👑</span>
+                                    <span>Brüksel panoramik turu: Kraliyet Sarayı, Grand Place, Atomium, Manneken Pis</span>
+                                </div>
+                                <div class="step">
+                                    <span class="step-icon">🍫</span>
+                                    <span>Brüksel çikolatası tadımı (helal onaylı dükkanlar listede!)</span>
+                                </div>
+                                <div class="step">
+                                    <span class="step-icon">🏨</span>
+                                    <span>Brüksel otelinde geceleme</span>
+                                </div>
+                            </div>
+                            <div class="pro-tip">
+                                <span class="pro-icon">💡</span>
+                                <span>Grand Place gece çok güzel! Akşam orada fotoğraf çektirmeyi unutma 📸</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-day="4">
+                    <div class="timeline-dot">4</div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-date">15 Temmuz Salı</div>
+                            <div class="timeline-cities">
+                                <span class="city-tag">🇫🇷 Paris</span>
+                            </div>
+                        </div>
+                        <h3 class="timeline-title">Brüksel → Paris 🗼</h3>
+                        <div class="timeline-body">
+                            <div class="timeline-steps">
+                                <div class="step">
+                                    <span class="step-icon">🍳</span>
+                                    <span>Otelde kahvaltı ve Paris'e hareket</span>
+                                </div>
+                                <div class="step">
+                                    <span class="step-icon">🗼</span>
+                                    <span>Panoramik Paris turu: Eyfel, Champs Elysées, Louvre, Zafer Takı, Concorde</span>
+                                </div>
+                                <div class="step">
+                                    <span class="step-icon">🌙</span>
+                                    <span>Ekstra: Paris by Night turu (45€) – ışıklar altında Paris</span>
+                                </div>
+                                <div class="step">
+                                    <span class="step-icon">🏨</span>
+                                    <span>Paris otelinde geceleme</span>
+                                </div>
+                            </div>
+                            <div class="pro-tip">
+                                <span class="pro-icon">💡</span>
+                                <span>Paris by Night turunu kesinlikle kaçırma! Eiffel'in ışık gösterisi saatte bir olur ✨</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-day="5">
+                    <div class="timeline-dot">5</div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-date">16 Temmuz Çarşamba</div>
+                            <div class="timeline-cities">
+                                <span class="city-tag">🇫🇷 Paris</span>
+                            </div>
+                        </div>
+                        <h3 class="timeline-title">Paris – Büyülü Şehir Günü</h3>
+                        <div class="timeline-body">
+                            <div class="timeline-steps">
+                                <div class="step">
+                                    <span class="step-icon">🍳</span>
+                                    <span>Otelde kahvaltı</span>
+                                </div>
+                                <div class="step">
+                                    <span class="step-icon">🗼</span>
+                                    <span>Ekstra: Büyülü Paris turu (110€) – Eiffel 2. kat çıkışı</span>
+                                </div>
+                                <div class="step">
+                                    <span class="step-icon">⛵</span>
+                                    <span>Seine Nehri'nde 1 saatlik tekne gezisi (Notre Dame, köprüler)</span>
+                                </div>
+                                <div class="step">
+                                    <span class="step-icon">🎨</span>
+                                    <span>Montmartre sanatçılar tepesi + Sacré-Cœur Bazilikası</span>
+                                </div>
+                                <div class="step">
+                                    <span class="step-icon">🏨</span>
+                                    <span>Paris otelinde geceleme</span>
+                                </div>
+                            </div>
+                            <div class="pro-tip">
+                                <span class="pro-icon">💡</span>
+                                <span>Montmartre'de isim çizdirme fırsatı var! Hatıra için güzel olur 🎨</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-day="6">
+                    <div class="timeline-dot">6</div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-date">17 Temmuz Perşembe</div>
+                            <div class="timeline-cities">
+                                <span class="city-tag">🇫🇷 Paris</span>
+                            </div>
+                        </div>
+                        <h3 class="timeline-title">Paris – Normandiya veya Disneyland</h3>
+                        <div class="timeline-body">
+                            <div class="timeline-steps">
+                                <div class="step">
+                                    <span class="step-icon">🍳</span>
+                                    <span>Otelde kahvaltı</span>
+                                </div>
+                                <div class="step">
+                                    <span class="step-icon">🛍️</span>
+                                    <span>Seçenek A: Normandiya turu (110€) – McArthurGlen Outlet + Deauville + Honfleur</span>
+                                </div>
+                                <div class="step">
+                                    <span class="step-icon">🏰</span>
+                                    <span>Seçenek B: Disneyland – Her yaşa hitap eden aktiviteler</span>
+                                </div>
+                                <div class="step">
+                                    <span class="step-icon">🏨</span>
+                                    <span>Paris otelinde geceleme</span>
+                                </div>
+                            </div>
+                            <div class="pro-tip">
+                                <span class="pro-icon">💡</span>
+                                <span>Disneyland seçersen Cuma günü kalabalık olur, sabah erken git! Yemek içeri pahalı, helal sandviç getir 🥪</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-day="7">
+                    <div class="timeline-dot">7</div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-date">18 Temmuz Cuma</div>
+                            <div class="timeline-cities">
+                                <span class="city-tag">🇱🇺 Lüksemburg</span>
+                            </div>
+                        </div>
+                        <h3 class="timeline-title">Paris → Lüksemburg</h3>
+                        <div class="timeline-body">
+                            <div class="timeline-steps">
+                                <div class="step">
+                                    <span class="step-icon">🍳</span>
+                                    <span>Otelde kahvaltı ve Lüksemburg'a hareket</span>
+                                </div>
+                                <div class="step">
+                                    <span class="step-icon">🌿</span>
+                                    <span>Ekstra: Remich & Schengen turu (45€) – Mosel Vadisi + Schengen anıtı</span>
+                                </div>
+                                <div class="step">
+                                    <span class="step-icon">🏛️</span>
+                                    <span>Lüksemburg panoramik turu: Notre Dame, Dükler Sarayı, Anayasa Meydanı</span>
+                                </div>
+                                <div class="step">
+                                    <span class="step-icon">🏨</span>
+                                    <span>Lüksemburg otelinde geceleme</span>
+                                </div>
+                            </div>
+                            <div class="pro-tip">
+                                <span class="pro-icon">💡</span>
+                                <span>Lüksemburg UNESCO Dünya Mirası! Schengen anıtında fotoğraf çektirilmek efsane olur 📸</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-day="8">
+                    <div class="timeline-dot">8</div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-date">19 Temmuz Cumartesi</div>
+                            <div class="timeline-cities">
+                                <span class="city-tag">🇩🇪 Düsseldorf</span>
+                                <span class="city-tag">🇹🇷 İstanbul</span>
+                            </div>
+                        </div>
+                        <h3 class="timeline-title">Lüksemburg → Düsseldorf → İstanbul ✈️</h3>
+                        <div class="timeline-body">
+                            <div class="timeline-steps">
+                                <div class="step">
+                                    <span class="step-icon">🍳</span>
+                                    <span>Kahvaltı ve odaların boşaltılması</span>
+                                </div>
+                                <div class="step">
+                                    <span class="step-icon">🚌</span>
+                                    <span>Düsseldorf havalimanına transfer</span>
+                                </div>
+                                <div class="step">
+                                    <span class="step-icon">✈️</span>
+                                    <span><strong>16:45</strong> – İstanbul uçuşu (Ajet Havayolları)</span>
+                                </div>
+                                <div class="step">
+                                    <span class="step-icon">🏠</span>
+                                    <span><strong>21:10</strong> – İstanbul'a varış ve turun sonu</span>
+                                </div>
+                            </div>
+                            <div class="pro-tip">
+                                <span class="pro-icon">💡</span>
+                                <span>Son güne havalimanında alışveriş için zaman bırak! Duty Free'de güzel şeyler olabilir 🎁</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cities Section -->
+    <section class="section section-dark" id="sehirler">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">🏛️ Keşfet</span>
+                <h2 class="section-title">Ziyaret Edeceğin Şehirler</h2>
+                <p class="section-desc">Her şehirde seni bekleyen tarihi ve kültürel hazineler</p>
+            </div>
+            <div class="cities-grid">
+
+                <div class="city-card" id="amsterdam-card">
+                    <div class="city-flag">🇳🇱</div>
+                    <div class="city-info">
+                        <h3 class="city-name">Amsterdam</h3>
+                        <p class="city-country">Hollanda</p>
+                    </div>
+                    <div class="city-spots">
+                        <div class="spot"><span class="spot-icon">⚙️</span> Zaanse Schans Yel Değirmenleri</div>
+                        <div class="spot"><span class="spot-icon">🌷</span> Marken Adası</div>
+                        <div class="spot"><span class="spot-icon">🧀</span> Volendam Balıkçı Köyü</div>
+                        <div class="spot"><span class="spot-icon">⛵</span> Kanal Turu</div>
+                        <div class="spot"><span class="spot-icon">🏛️</span> Rijksmuseum</div>
+                        <div class="spot"><span class="spot-icon">💐</span> Bloemenmarkt (Çiçek Pazarı)</div>
+                    </div>
+                    <div class="city-tip">
+                        <strong>💡 İpucu:</strong> Bisiklet kullanımı yaygın, yollarda dikkatli ol! Metro ve tram çok kolay kullanılır.
+                    </div>
+                    <a href="https://maps.google.com/?q=Amsterdam" target="_blank" class="city-map-btn">🗺️ Haritada Gör</a>
+                </div>
+
+                <div class="city-card" id="brugge-card">
+                    <div class="city-flag">🇧🇪</div>
+                    <div class="city-info">
+                        <h3 class="city-name">Brügge</h3>
+                        <p class="city-country">Belçika</p>
+                    </div>
+                    <div class="city-spots">
+                        <div class="spot"><span class="spot-icon">🏰</span> UNESCO Mirası Tarihi Merkez</div>
+                        <div class="spot"><span class="spot-icon">🌊</span> Tarihi Kanallar</div>
+                        <div class="spot"><span class="spot-icon">⛪</span> Eski Köprüler</div>
+                        <div class="spot"><span class="spot-icon">🍺</span> Belçika Birası (Restoranlar)</div>
+                        <div class="spot"><span class="spot-icon">🍫</span> El Yapımı Çikolatalar</div>
+                    </div>
+                    <div class="city-tip">
+                        <strong>💡 İpucu:</strong> Tekne turu şart! Kanallardan şehri görmek bambaşka bir deneyim 🛶
+                    </div>
+                    <a href="https://maps.google.com/?q=Brugge+Belgium" target="_blank" class="city-map-btn">🗺️ Haritada Gör</a>
+                </div>
+
+                <div class="city-card" id="bruksel-card">
+                    <div class="city-flag">🇧🇪</div>
+                    <div class="city-info">
+                        <h3 class="city-name">Brüksel</h3>
+                        <p class="city-country">Belçika</p>
+                    </div>
+                    <div class="city-spots">
+                        <div class="spot"><span class="spot-icon">👑</span> Kraliyet Sarayı</div>
+                        <div class="spot"><span class="spot-icon">🏛️</span> Grand Place (Büyük Meydan)</div>
+                        <div class="spot"><span class="spot-icon">⚛️</span> Atomium Anıtı</div>
+                        <div class="spot"><span class="spot-icon">💧</span> Manneken Pis Heykeli</div>
+                        <div class="spot"><span class="spot-icon">🏦</span> Borsa Binası</div>
+                        <div class="spot"><span class="spot-icon">🍫</span> Çikolata Dükkanları</div>
+                    </div>
+                    <div class="city-tip">
+                        <strong>💡 İpucu:</strong> Grand Place gece muhteşem görünür! Avrupa'nın en güzel meydanlarından biri.
+                    </div>
+                    <a href="https://maps.google.com/?q=Grand+Place+Brussels" target="_blank" class="city-map-btn">🗺️ Haritada Gör</a>
+                </div>
+
+                <div class="city-card featured" id="paris-card">
+                    <div class="city-flag">🇫🇷</div>
+                    <div class="city-info">
+                        <h3 class="city-name">Paris</h3>
+                        <p class="city-country">Fransa · 3 Gece</p>
+                    </div>
+                    <div class="city-spots">
+                        <div class="spot"><span class="spot-icon">🗼</span> Eyfel Kulesi (2. kata çıkış!)</div>
+                        <div class="spot"><span class="spot-icon">🎨</span> Louvre Müzesi (Mona Lisa!)</div>
+                        <div class="spot"><span class="spot-icon">🌿</span> Champs-Elysées Caddesi</div>
+                        <div class="spot"><span class="spot-icon">⛪</span> Notre Dame Katedrali</div>
+                        <div class="spot"><span class="spot-icon">🎪</span> Montmartre & Sacré-Cœur</div>
+                        <div class="spot"><span class="spot-icon">⚔️</span> Zafer Takı</div>
+                        <div class="spot"><span class="spot-icon">⛵</span> Seine Nehri Tekne Turu</div>
+                        <div class="spot"><span class="spot-icon">🏰</span> Versailles Sarayı (ekstra)</div>
+                    </div>
+                    <div class="city-tip">
+                        <strong>💡 İpucu:</strong> Paris'te Metro çok kolay! "Navigo Easy" kart al, günlük geziler için ideal.
+                    </div>
+                    <a href="https://maps.google.com/?q=Eiffel+Tower+Paris" target="_blank" class="city-map-btn">🗺️ Haritada Gör</a>
+                </div>
+
+                <div class="city-card" id="luksemburg-card">
+                    <div class="city-flag">🇱🇺</div>
+                    <div class="city-info">
+                        <h3 class="city-name">Lüksemburg</h3>
+                        <p class="city-country">Lüksemburg</p>
+                    </div>
+                    <div class="city-spots">
+                        <div class="spot"><span class="spot-icon">🏰</span> Dükler Sarayı</div>
+                        <div class="spot"><span class="spot-icon">⛪</span> Notre Dame Katedrali</div>
+                        <div class="spot"><span class="spot-icon">🌄</span> Petrus Nehri Vadisi</div>
+                        <div class="spot"><span class="spot-icon">🏛️</span> Anayasa Meydanı</div>
+                        <div class="spot"><span class="spot-icon">📜</span> Schengen Anıtı</div>
+                        <div class="spot"><span class="spot-icon">🍷</span> Mosel Vadisi</div>
+                    </div>
+                    <div class="city-tip">
+                        <strong>💡 İpucu:</strong> Lüksemburg'da ulaşım ücretsiz! Otobüs ve tram serbesttir.
+                    </div>
+                    <a href="https://maps.google.com/?q=Luxembourg+City" target="_blank" class="city-map-btn">🗺️ Haritada Gör</a>
+                </div>
+
+                <div class="city-card" id="dusseldorf-card">
+                    <div class="city-flag">🇩🇪</div>
+                    <div class="city-info">
+                        <h3 class="city-name">Düsseldorf</h3>
+                        <p class="city-country">Almanya</p>
+                    </div>
+                    <div class="city-spots">
+                        <div class="spot"><span class="spot-icon">📡</span> Rheinturm (Dönen Restoran)</div>
+                        <div class="spot"><span class="spot-icon">🛍️</span> Königsallee (Lüks Alışveriş)</div>
+                        <div class="spot"><span class="spot-icon">🌳</span> Hofgarten Parkı</div>
+                        <div class="spot"><span class="spot-icon">🏘️</span> Altstadt (Tarihi Eski Kent)</div>
+                    </div>
+                    <div class="city-tip">
+                        <strong>💡 İpucu:</strong> Düsseldorf'ta büyük Türk topluluğu var! Türkçe konuşulan dükkânlar bulabilirsin.
+                    </div>
+                    <a href="https://maps.google.com/?q=Düsseldorf+Altstadt" target="_blank" class="city-map-btn">🗺️ Haritada Gör</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Halal Food Section -->
+    <section class="section" id="yemek">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">🍽️ Helal Yemek</span>
+                <h2 class="section-title">Türk Restoranlar & Helal Lokantalar</h2>
+                <p class="section-desc">Her şehirde seni bekleyen güvenilir helal yemek noktaları</p>
+            </div>
+
+            <div class="restaurant-tabs">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" onclick="showCity('amsterdam-food')" id="tab-amsterdam">🇳🇱 Amsterdam</button>
+                    <button class="tab-btn" onclick="showCity('bruksel-food')" id="tab-bruksel">🇧🇪 Brüksel</button>
+                    <button class="tab-btn" onclick="showCity('paris-food')" id="tab-paris">🇫🇷 Paris</button>
+                    <button class="tab-btn" onclick="showCity('luksemburg-food')" id="tab-luksemburg">🇱🇺 Lüksemburg</button>
+                    <button class="tab-btn" onclick="showCity('dusseldorf-food')" id="tab-dusseldorf">🇩🇪 Düsseldorf</button>
+                </div>
+
+                <div class="food-panels">
+                    <!-- Amsterdam -->
+                    <div class="food-panel active" id="amsterdam-food">
+                        <div class="restaurant-grid">
+                            <div class="restaurant-card">
+                                <div class="rest-header">
+                                    <span class="rest-flag">🇹🇷</span>
+                                    <div>
+                                        <div class="rest-name">Bazar Restaurant</div>
+                                        <div class="rest-type">Türk & Orta Doğu Mutfağı</div>
+                                    </div>
+                                    <div class="rest-badge halal">✓ Helal</div>
+                                </div>
+                                <div class="rest-info">
+                                    <div class="rest-detail"><span>📍</span> Albert Cuypstraat 182, Amsterdam</div>
+                                    <div class="rest-detail"><span>⏰</span> 09:00 – 01:00</div>
+                                    <div class="rest-detail"><span>💰</span> €10–20 kişi başı</div>
+                                    <div class="rest-detail"><span>⭐</span> 4.2/5 Google</div>
+                                </div>
+                                <div class="rest-desc">Albert Cuyp pazarının yanında. Geniş menüsü ve atmosferiyle popüler bir mekan.</div>
+                                <a href="https://maps.google.com/?q=Bazar+Restaurant+Amsterdam" target="_blank" class="rest-map-btn">🗺️ Haritaya Git</a>
+                            </div>
+
+                            <div class="restaurant-card">
+                                <div class="rest-header">
+                                    <span class="rest-flag">🇹🇷</span>
+                                    <div>
+                                        <div class="rest-name">Grill House Amsterdam</div>
+                                        <div class="rest-type">Türk Izgara & Kebap</div>
+                                    </div>
+                                    <div class="rest-badge halal">✓ Helal</div>
+                                </div>
+                                <div class="rest-info">
+                                    <div class="rest-detail"><span>📍</span> Kinkerstraat, Amsterdam</div>
+                                    <div class="rest-detail"><span>⏰</span> 12:00 – 22:00</div>
+                                    <div class="rest-detail"><span>💰</span> €12–25 kişi başı</div>
+                                    <div class="rest-detail"><span>⭐</span> 4.4/5 Google</div>
+                                </div>
+                                <div class="rest-desc">Lezzetli Türk ızgaraları. Adana kebap ve karışık ızgara tabakları mükemmel.</div>
+                                <a href="https://maps.google.com/?q=Grill+House+Amsterdam+Kinkerstraat" target="_blank" class="rest-map-btn">🗺️ Haritaya Git</a>
+                            </div>
+
+                            <div class="restaurant-card">
+                                <div class="rest-header">
+                                    <span class="rest-flag">🌍</span>
+                                    <div>
+                                        <div class="rest-name">Yamazato Halal</div>
+                                        <div class="rest-type">Asya & Orta Doğu</div>
+                                    </div>
+                                    <div class="rest-badge halal">✓ Helal</div>
+                                </div>
+                                <div class="rest-info">
+                                    <div class="rest-detail"><span>📍</span> Mercanweg, Amsterdam</div>
+                                    <div class="rest-detail"><span>⏰</span> 11:00 – 21:00</div>
+                                    <div class="rest-detail"><span>💰</span> €8–15 kişi başı</div>
+                                    <div class="rest-detail"><span>⭐</span> 4.0/5 Google</div>
+                                </div>
+                                <div class="rest-desc">Uygun fiyatlı helal yemekler. Öğle yemeği için ideal.</div>
+                                <a href="https://maps.google.com/?q=Halal+Restaurant+Amsterdam" target="_blank" class="rest-map-btn">🗺️ Haritaya Git</a>
+                            </div>
+
+                            <div class="restaurant-card tip-card">
+                                <div class="tip-icon">💡</div>
+                                <div class="tip-text">Amsterdam'da "Halal slager" (helal kasap) dükkanları çok yaygın. Çarşı pazarlarda da helal sertifikalı gıda bulabilirsin!</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Brüksel -->
+                    <div class="food-panel" id="bruksel-food">
+                        <div class="restaurant-grid">
+                            <div class="restaurant-card">
+                                <div class="rest-header">
+                                    <span class="rest-flag">🇹🇷</span>
+                                    <div>
+                                        <div class="rest-name">Bosphorus Restaurant</div>
+                                        <div class="rest-type">Türk Mutfağı</div>
+                                    </div>
+                                    <div class="rest-badge halal">✓ Helal</div>
+                                </div>
+                                <div class="rest-info">
+                                    <div class="rest-detail"><span>📍</span> Rue de Laeken, Brussels</div>
+                                    <div class="rest-detail"><span>⏰</span> 11:00 – 22:00</div>
+                                    <div class="rest-detail"><span>💰</span> €12–22 kişi başı</div>
+                                    <div class="rest-detail"><span>⭐</span> 4.3/5 Google</div>
+                                </div>
+                                <div class="rest-desc">Brüksel merkezinde otantik Türk yemekleri. Lahmacun ve pide çeşitleri muhteşem.</div>
+                                <a href="https://maps.google.com/?q=Bosphorus+Restaurant+Brussels" target="_blank" class="rest-map-btn">🗺️ Haritaya Git</a>
+                            </div>
+
+                            <div class="restaurant-card">
+                                <div class="rest-header">
+                                    <span class="rest-flag">🇹🇷</span>
+                                    <div>
+                                        <div class="rest-name">Istanbul Restaurant Brussels</div>
+                                        <div class="rest-type">Türk Kebap & Izgara</div>
+                                    </div>
+                                    <div class="rest-badge halal">✓ Helal</div>
+                                </div>
+                                <div class="rest-info">
+                                    <div class="rest-detail"><span>📍</span> Chaussée de Haecht, Brussels</div>
+                                    <div class="rest-detail"><span>⏰</span> 12:00 – 23:00</div>
+                                    <div class="rest-detail"><span>💰</span> €10–20 kişi başı</div>
+                                    <div class="rest-detail"><span>⭐</span> 4.1/5 Google</div>
+                                </div>
+                                <div class="rest-desc">Türkçe konuşan personel var. Döner, kebap ve ev yemekleri mevcut.</div>
+                                <a href="https://maps.google.com/?q=Turkish+Restaurant+Brussels" target="_blank" class="rest-map-btn">🗺️ Haritaya Git</a>
+                            </div>
+
+                            <div class="restaurant-card">
+                                <div class="rest-header">
+                                    <span class="rest-flag">🇸🇦</span>
+                                    <div>
+                                        <div class="rest-name">Al Basha Lebanese</div>
+                                        <div class="rest-type">Lübnan Mutfağı</div>
+                                    </div>
+                                    <div class="rest-badge halal">✓ Helal</div>
+                                </div>
+                                <div class="rest-info">
+                                    <div class="rest-detail"><span>📍</span> Rue du Fossé aux Loups, Brussels</div>
+                                    <div class="rest-detail"><span>⏰</span> 12:00 – 23:00</div>
+                                    <div class="rest-detail"><span>💰</span> €15–30 kişi başı</div>
+                                    <div class="rest-detail"><span>⭐</span> 4.5/5 Google</div>
+                                </div>
+                                <div class="rest-desc">Orta Doğu lezzetleri. Humus, kebap ve mezeler mükemmel kalitede.</div>
+                                <a href="https://maps.google.com/?q=Al+Basha+Brussels" target="_blank" class="rest-map-btn">🗺️ Haritaya Git</a>
+                            </div>
+
+                            <div class="restaurant-card">
+                                <div class="rest-header">
+                                    <span class="rest-flag">🍫</span>
+                                    <div>
+                                        <div class="rest-name">Helal Çikolata Dükkanları</div>
+                                        <div class="rest-type">Belçika Çikolatası</div>
+                                    </div>
+                                    <div class="rest-badge halal">✓ Helal</div>
+                                </div>
+                                <div class="rest-info">
+                                    <div class="rest-detail"><span>📍</span> Grand Place çevresi</div>
+                                    <div class="rest-detail"><span>⏰</span> 09:00 – 20:00</div>
+                                    <div class="rest-detail"><span>💰</span> €5–15 kutu</div>
+                                </div>
+                                <div class="rest-desc">Belçika çikolatası Brüksel'in en ünlü ürünü! Satın almadan dönme 🍫</div>
+                                <a href="https://maps.google.com/?q=Chocolate+shops+Grand+Place+Brussels" target="_blank" class="rest-map-btn">🗺️ Haritaya Git</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Paris -->
+                    <div class="food-panel" id="paris-food">
+                        <div class="restaurant-grid">
+                            <div class="restaurant-card">
+                                <div class="rest-header">
+                                    <span class="rest-flag">🇹🇷</span>
+                                    <div>
+                                        <div class="rest-name">Urfa Durum Paris</div>
+                                        <div class="rest-type">Türk Dürüm & Kebap</div>
+                                    </div>
+                                    <div class="rest-badge halal">✓ Helal</div>
+                                </div>
+                                <div class="rest-info">
+                                    <div class="rest-detail"><span>📍</span> Rue du Faubourg Saint-Denis, Paris 10e</div>
+                                    <div class="rest-detail"><span>⏰</span> 11:00 – 23:00</div>
+                                    <div class="rest-detail"><span>💰</span> €8–15 kişi başı</div>
+                                    <div class="rest-detail"><span>⭐</span> 4.5/5 Google</div>
+                                </div>
+                                <div class="rest-desc">Paris'in en iyi Türk dürümü yapılan yerlerinden. Urfa usulü lezzetli dürümler!</div>
+                                <a href="https://maps.google.com/?q=Urfa+Durum+Paris+Faubourg+Saint-Denis" target="_blank" class="rest-map-btn">🗺️ Haritaya Git</a>
+                            </div>
+
+                            <div class="restaurant-card">
+                                <div class="rest-header">
+                                    <span class="rest-flag">🇹🇷</span>
+                                    <div>
+                                        <div class="rest-name">Istanbul Kebab Paris</div>
+                                        <div class="rest-type">Türk Restoranı</div>
+                                    </div>
+                                    <div class="rest-badge halal">✓ Helal</div>
+                                </div>
+                                <div class="rest-info">
+                                    <div class="rest-detail"><span>📍</span> Rue de la Roquette, Paris 11e</div>
+                                    <div class="rest-detail"><span>⏰</span> 11:00 – 00:00</div>
+                                    <div class="rest-detail"><span>💰</span> €12–20 kişi başı</div>
+                                    <div class="rest-detail"><span>⭐</span> 4.3/5 Google</div>
+                                </div>
+                                <div class="rest-desc">Türkçe konuşan personel. İskender, adana kebap ve ev yemekleri var.</div>
+                                <a href="https://maps.google.com/?q=Istanbul+Kebab+Paris+Roquette" target="_blank" class="rest-map-btn">🗺️ Haritaya Git</a>
+                            </div>
+
+                            <div class="restaurant-card">
+                                <div class="rest-header">
+                                    <span class="rest-flag">🇹🇷</span>
+                                    <div>
+                                        <div class="rest-name">Pera Restaurant Paris</div>
+                                        <div class="rest-type">Türk Fine Dining</div>
+                                    </div>
+                                    <div class="rest-badge halal">✓ Helal</div>
+                                </div>
+                                <div class="rest-info">
+                                    <div class="rest-detail"><span>📍</span> Rue Saint-Augustin, Paris 2e</div>
+                                    <div class="rest-detail"><span>⏰</span> 12:00 – 22:30</div>
+                                    <div class="rest-detail"><span>💰</span> €20–40 kişi başı</div>
+                                    <div class="rest-detail"><span>⭐</span> 4.6/5 Google</div>
+                                </div>
+                                <div class="rest-desc">Şık ortamda Türk mutfağının en seçkin lezzetleri. Özel bir akşam yemeği için ideal!</div>
+                                <a href="https://maps.google.com/?q=Pera+Restaurant+Paris+Saint-Augustin" target="_blank" class="rest-map-btn">🗺️ Haritaya Git</a>
+                            </div>
+
+                            <div class="restaurant-card">
+                                <div class="rest-header">
+                                    <span class="rest-flag">🌍</span>
+                                    <div>
+                                        <div class="rest-name">Rue du Faubourg Saint-Denis</div>
+                                        <div class="rest-type">Helal Restoran Sokağı</div>
+                                    </div>
+                                    <div class="rest-badge halal">✓ Tüm Helal</div>
+                                </div>
+                                <div class="rest-info">
+                                    <div class="rest-detail"><span>📍</span> 10. Arrondissement, Paris</div>
+                                    <div class="rest-detail"><span>⏰</span> 08:00 – 02:00</div>
+                                    <div class="rest-detail"><span>💰</span> €6–15 kişi başı</div>
+                                </div>
+                                <div class="rest-desc">Paris'in helal restoran caddesi! Türk, Kuzey Afrika ve Orta Doğu mutfağı bir arada.</div>
+                                <a href="https://maps.google.com/?q=Rue+du+Faubourg+Saint-Denis+Paris" target="_blank" class="rest-map-btn">🗺️ Haritaya Git</a>
+                            </div>
+
+                            <div class="restaurant-card">
+                                <div class="rest-header">
+                                    <span class="rest-flag">🇸🇦</span>
+                                    <div>
+                                        <div class="rest-name">Al Diwan Brasserie</div>
+                                        <div class="rest-type">Orta Doğu Mutfağı</div>
+                                    </div>
+                                    <div class="rest-badge halal">✓ Helal</div>
+                                </div>
+                                <div class="rest-info">
+                                    <div class="rest-detail"><span>📍</span> Avenue George V, Paris 8e</div>
+                                    <div class="rest-detail"><span>⏰</span> 12:00 – 23:00</div>
+                                    <div class="rest-detail"><span>💰</span> €25–50 kişi başı</div>
+                                    <div class="rest-detail"><span>⭐</span> 4.7/5 Google</div>
+                                </div>
+                                <div class="rest-desc">Eyfel'e yakın, lüks helal restoran. Özel bir akşam için mükemmel!</div>
+                                <a href="https://maps.google.com/?q=Al+Diwan+Paris+George+V" target="_blank" class="rest-map-btn">🗺️ Haritaya Git</a>
+                            </div>
+
+                            <div class="restaurant-card tip-card">
+                                <div class="tip-icon">💡</div>
+                                <div class="tip-text">Paris'te "HalalSquare" uygulamasını indir! GPS ile etrafındaki helal restoranları gösterir. Çok kullanışlı!</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Lüksemburg -->
+                    <div class="food-panel" id="luksemburg-food">
+                        <div class="restaurant-grid">
+                            <div class="restaurant-card">
+                                <div class="rest-header">
+                                    <span class="rest-flag">🇹🇷</span>
+                                    <div>
+                                        <div class="rest-name">Anatolia Restaurant</div>
+                                        <div class="rest-type">Türk Mutfağı</div>
+                                    </div>
+                                    <div class="rest-badge halal">✓ Helal</div>
+                                </div>
+                                <div class="rest-info">
+                                    <div class="rest-detail"><span>📍</span> Avenue de la Gare, Luxembourg</div>
+                                    <div class="rest-detail"><span>⏰</span> 11:30 – 22:00</div>
+                                    <div class="rest-detail"><span>💰</span> €12–25 kişi başı</div>
+                                    <div class="rest-detail"><span>⭐</span> 4.2/5 Google</div>
+                                </div>
+                                <div class="rest-desc">Lüksemburg istasyona yakın Türk restoranı. Ev yemekleri ve ızgara çeşitleri.</div>
+                                <a href="https://maps.google.com/?q=Turkish+Restaurant+Luxembourg+City" target="_blank" class="rest-map-btn">🗺️ Haritaya Git</a>
+                            </div>
+
+                            <div class="restaurant-card">
+                                <div class="rest-header">
+                                    <span class="rest-flag">🌍</span>
+                                    <div>
+                                        <div class="rest-name">Merhaba Restaurant</div>
+                                        <div class="rest-type">Orta Doğu & Türk</div>
+                                    </div>
+                                    <div class="rest-badge halal">✓ Helal</div>
+                                </div>
+                                <div class="rest-info">
+                                    <div class="rest-detail"><span>📍</span> Rue de Strasbourg, Luxembourg</div>
+                                    <div class="rest-detail"><span>⏰</span> 10:00 – 21:00</div>
+                                    <div class="rest-detail"><span>💰</span> €10–20 kişi başı</div>
+                                    <div class="rest-detail"><span>⭐</span> 4.0/5 Google</div>
+                                </div>
+                                <div class="rest-desc">Küçük ama lezzetli bir mekan. Çorba ve ana yemekleri mükemmel.</div>
+                                <a href="https://maps.google.com/?q=Halal+Restaurant+Luxembourg" target="_blank" class="rest-map-btn">🗺️ Haritaya Git</a>
+                            </div>
+
+                            <div class="restaurant-card tip-card">
+                                <div class="tip-icon">💡</div>
+                                <div class="tip-text">Lüksemburg'da Türk toplumu aktif! Rehberinden yardım isteyebilirsin, Türkçe konuşulan mekanları biliyor olabilir.</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Düsseldorf -->
+                    <div class="food-panel" id="dusseldorf-food">
+                        <div class="restaurant-grid">
+                            <div class="restaurant-card">
+                                <div class="rest-header">
+                                    <span class="rest-flag">🇹🇷</span>
+                                    <div>
+                                        <div class="rest-name">Beyti Restaurant Düsseldorf</div>
+                                        <div class="rest-type">Türk Et Lokantası</div>
+                                    </div>
+                                    <div class="rest-badge halal">✓ Helal</div>
+                                </div>
+                                <div class="rest-info">
+                                    <div class="rest-detail"><span>📍</span> Oberbilker Allee, Düsseldorf</div>
+                                    <div class="rest-detail"><span>⏰</span> 11:00 – 22:00</div>
+                                    <div class="rest-detail"><span>💰</span> €12–25 kişi başı</div>
+                                    <div class="rest-detail"><span>⭐</span> 4.4/5 Google</div>
+                                </div>
+                                <div class="rest-desc">Düsseldorf'un en köklü Türk restoranlarından. İskender ve kavurma muhteşem!</div>
+                                <a href="https://maps.google.com/?q=Turkish+Restaurant+Dusseldorf+Oberbilker" target="_blank" class="rest-map-btn">🗺️ Haritaya Git</a>
+                            </div>
+
+                            <div class="restaurant-card">
+                                <div class="rest-header">
+                                    <span class="rest-flag">🇹🇷</span>
+                                    <div>
+                                        <div class="rest-name">Türk Mahallesi – Oberbilk</div>
+                                        <div class="rest-type">Türk Restoran Bölgesi</div>
+                                    </div>
+                                    <div class="rest-badge halal">✓ Helal</div>
+                                </div>
+                                <div class="rest-info">
+                                    <div class="rest-detail"><span>📍</span> Oberbilk Mahallesi, Düsseldorf</div>
+                                    <div class="rest-detail"><span>⏰</span> Çeşitli saatler</div>
+                                    <div class="rest-detail"><span>💰</span> €8–20 kişi başı</div>
+                                </div>
+                                <div class="rest-desc">Düsseldorf'un "küçük Türkiye"si! Burada Türkçe konuşmak ve helal yemek yemek çok kolay.</div>
+                                <a href="https://maps.google.com/?q=Oberbilk+Dusseldorf" target="_blank" class="rest-map-btn">🗺️ Haritaya Git</a>
+                            </div>
+
+                            <div class="restaurant-card tip-card">
+                                <div class="tip-icon">💡</div>
+                                <div class="tip-text">Düsseldorf'ta Türk nüfus yoğun! Havalimanında çıkınca veya tur başında serbest zaman kalırsa Türk lokantalarına git. Hem ucuz hem lezzetli!</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Supermarkets Section -->
+    <section class="section section-dark" id="market">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">🛒 Alışveriş</span>
+                <h2 class="section-title">Süpermarketler & Su Bulma Rehberi</h2>
+                <p class="section-desc">Her şehirde su, atıştırmalık ve ihtiyaçlarını karşılayabileceğin noktalar</p>
+            </div>
+
+            <div class="market-grid">
+                <div class="market-card">
+                    <div class="market-header">
+                        <span class="market-flag">🇳🇱</span>
+                        <h3>Amsterdam – Hollanda</h3>
+                    </div>
+                    <div class="market-items">
+                        <div class="market-item">
+                            <div class="market-name">🟠 Albert Heijn</div>
+                            <div class="market-info">En yaygın süpermarket zinciri. Her sokakta bulabilirsin!</div>
+                            <div class="market-hours">⏰ 07:00–22:00</div>
+                        </div>
+                        <div class="market-item">
+                            <div class="market-name">🔵 Jumbo</div>
+                            <div class="market-info">Geniş ürün yelpazesi, uygun fiyat. Turist bölgelerinde de var.</div>
+                            <div class="market-hours">⏰ 07:00–21:00</div>
+                        </div>
+                        <div class="market-item">
+                            <div class="market-name">🌙 Teli Market (Türk)</div>
+                            <div class="market-info">Türk ve helal ürünler. Sucuk, peynir, çay bulabilirsin!</div>
+                            <div class="market-hours">⏰ 08:00–23:00</div>
+                        </div>
+                    </div>
+                    <div class="market-tip">💧 <strong>Su fiyatı:</strong> ~€0.5–1 (0.5L) | Büyük şişe €1–1.5</div>
+                </div>
+
+                <div class="market-card">
+                    <div class="market-header">
+                        <span class="market-flag">🇧🇪</span>
+                        <h3>Brüksel – Belçika</h3>
+                    </div>
+                    <div class="market-items">
+                        <div class="market-item">
+                            <div class="market-name">🟡 Delhaize / AD Delhaize</div>
+                            <div class="market-info">Belçika'nın en büyük süpermarket zinciri. Güvenilir ve yaygın.</div>
+                            <div class="market-hours">⏰ 08:00–21:00</div>
+                        </div>
+                        <div class="market-item">
+                            <div class="market-name">🟢 Carrefour Express</div>
+                            <div class="market-info">Küçük formatlı mağazalar, şehir içinde çok sayıda.</div>
+                            <div class="market-hours">⏰ 07:00–22:00</div>
+                        </div>
+                        <div class="market-item">
+                            <div class="market-name">🌙 Türk & Arap Marketler</div>
+                            <div class="market-info">Molenbeek bölgesinde çok sayıda helal market var.</div>
+                            <div class="market-hours">⏰ 08:00–23:00</div>
+                        </div>
+                    </div>
+                    <div class="market-tip">💧 <strong>Su fiyatı:</strong> ~€0.5–0.8 (0.5L) | Çeşme suyu içilebilir!</div>
+                </div>
+
+                <div class="market-card featured-market">
+                    <div class="market-header">
+                        <span class="market-flag">🇫🇷</span>
+                        <h3>Paris – Fransa ⭐</h3>
+                    </div>
+                    <div class="market-items">
+                        <div class="market-item">
+                            <div class="market-name">🔴 Monoprix</div>
+                            <div class="market-info">Şehir merkezinde en yaygın süpermarket. Her şey var!</div>
+                            <div class="market-hours">⏰ 09:00–22:00</div>
+                        </div>
+                        <div class="market-item">
+                            <div class="market-name">🟢 Franprix</div>
+                            <div class="market-info">Küçük ama işlevsel. Otel yakınında mutlaka bir tane bulursun.</div>
+                            <div class="market-hours">⏰ 07:00–22:00</div>
+                        </div>
+                        <div class="market-item">
+                            <div class="market-name">🔵 Carrefour City</div>
+                            <div class="market-info">24 saate kadar açık olanları var. Metro çıkışlarında çok.</div>
+                            <div class="market-hours">⏰ 07:00–23:00</div>
+                        </div>
+                        <div class="market-item">
+                            <div class="market-name">🌙 Tang Frères (Asya Market)</div>
+                            <div class="market-info">13. Arrondissement'da dev Asya marketi. Helal bölümü var!</div>
+                            <div class="market-hours">⏰ 09:00–21:00</div>
+                        </div>
+                        <div class="market-item">
+                            <div class="market-name">🇹🇷 Türk Marketleri (10. Arr.)</div>
+                            <div class="market-info">Faubourg Saint-Denis sokağında Türk marketleri sıralanmış!</div>
+                            <div class="market-hours">⏰ 08:00–23:00</div>
+                        </div>
+                    </div>
+                    <div class="market-tip">💧 <strong>Su fiyatı:</strong> ~€0.5–1.5 | Turist bölgelerinde pahalı! Supermarketten al.</div>
+                </div>
+
+                <div class="market-card">
+                    <div class="market-header">
+                        <span class="market-flag">🇱🇺</span>
+                        <h3>Lüksemburg</h3>
+                    </div>
+                    <div class="market-items">
+                        <div class="market-item">
+                            <div class="market-name">🟡 Cactus Supermarché</div>
+                            <div class="market-info">Lüksemburg'un yerli süpermarket zinciri. Geniş ürün çeşidi.</div>
+                            <div class="market-hours">⏰ 08:00–20:00</div>
+                        </div>
+                        <div class="market-item">
+                            <div class="market-name">🔴 Match Supermarché</div>
+                            <div class="market-info">Şehir merkezine yakın, uygun fiyatlı.</div>
+                            <div class="market-hours">⏰ 07:00–21:00</div>
+                        </div>
+                    </div>
+                    <div class="market-tip">💧 <strong>Su fiyatı:</strong> ~€0.8–1.2 | Çeşme suyu içilebilir!</div>
+                </div>
+
+                <div class="market-card">
+                    <div class="market-header">
+                        <span class="market-flag">🇩🇪</span>
+                        <h3>Düsseldorf – Almanya</h3>
+                    </div>
+                    <div class="market-items">
+                        <div class="market-item">
+                            <div class="market-name">🟡 REWE</div>
+                            <div class="market-info">Almanya'nın en yaygın süpermarketlerinden. Güvenilir.</div>
+                            <div class="market-hours">⏰ 07:00–22:00</div>
+                        </div>
+                        <div class="market-item">
+                            <div class="market-name">⚫ LIDL</div>
+                            <div class="market-info">Süper uygun fiyatlar! Su ve atıştırmalık için ideal.</div>
+                            <div class="market-hours">⏰ 07:00–22:00</div>
+                        </div>
+                        <div class="market-item">
+                            <div class="market-name">🌙 Türk Marketleri (Oberbilk)</div>
+                            <div class="market-info">Türkçe konuşulan helal marketler. Her şeyi Türkçe sorabilirsin!</div>
+                            <div class="market-hours">⏰ 08:00–23:00</div>
+                        </div>
+                    </div>
+                    <div class="market-tip">💧 <strong>Su fiyatı:</strong> ~€0.3–0.8 | Almanya'da en ucuz! Pfand (depozito) şişesi seçme.</div>
+                </div>
+
+                <div class="market-card info-market">
+                    <div class="market-header">
+                        <span class="market-flag">💡</span>
+                        <h3>Genel Su & Alışveriş İpuçları</h3>
+                    </div>
+                    <div class="market-items">
+                        <div class="market-item">
+                            <div class="market-name">🔴 Kaçın: Turistik lokasyonlar</div>
+                            <div class="market-info">Eyfel altı, merkezi meydanlar gibi yerlerde fiyatlar 3-5 kat fazla!</div>
+                        </div>
+                        <div class="market-item">
+                            <div class="market-name">✅ Yap: Sabah büyük şişe al</div>
+                            <div class="market-info">Günlük büyük (1.5L) şişe sabah al, Türkiye'de olduğu fiyata süpermakette!</div>
+                        </div>
+                        <div class="market-item">
+                            <div class="market-name">🚰 Birbiri: Çeşme suları</div>
+                            <div class="market-info">Hollanda, Belçika, Lüksemburg ve Almanya'da çeşme suyu içilebilir kalitede!</div>
+                        </div>
+                        <div class="market-item">
+                            <div class="market-name">📱 Uygulama: Too Good To Go</div>
+                            <div class="market-info">Kapatma saatinde restoran ve marketlerden ucuz yemek kutusu! İndirmeyi unut.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transportation Section -->
+    <section class="section" id="ulasim">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">🚇 Ulaşım</span>
+                <h2 class="section-title">Şehir İçi Ulaşım Rehberi</h2>
+                <p class="section-desc">Her şehirde nasıl dolaşacağını öğren, taksi tutma parasını birdir!</p>
+            </div>
+
+            <div class="transport-grid">
+                <div class="transport-card">
+                    <div class="transport-header">
+                        <span class="transport-emoji">🇳🇱</span>
+                        <h3>Amsterdam</h3>
+                    </div>
+                    <div class="transport-items">
+                        <div class="transport-item">
+                            <div class="transport-icon">🚊</div>
+                            <div>
+                                <div class="transport-name">Tram & Metro</div>
+                                <div class="transport-desc">GVB kartı al (€3.50 kart + bakiye yükle). Tram 1, 2, 5 merkez için ideal.</div>
+                            </div>
+                        </div>
+                        <div class="transport-item">
+                            <div class="transport-icon">🎫</div>
+                            <div>
+                                <div class="transport-name">1 Günlük Kart</div>
+                                <div class="transport-desc">€8.50 – Sınırsız tram, metro ve otobüs. Çok gideceksen değer!</div>
+                            </div>
+                        </div>
+                        <div class="transport-item">
+                            <div class="transport-icon">⛴️</div>
+                            <div>
+                                <div class="transport-name">Ücretsiz Ferry</div>
+                                <div class="transport-desc">Centraal Station arkasından karşı yakaya ücretsiz geçiş! Harika manzara.</div>
+                            </div>
+                        </div>
+                        <div class="transport-item">
+                            <div class="transport-icon">🚖</div>
+                            <div>
+                                <div class="transport-name">Taksi</div>
+                                <div class="transport-desc">Pahalı! Uber mevcut ve daha uygun. Ancak tram yeterliyse kullanma.</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="transport-app">
+                        <strong>📱 Uygulama:</strong> "GVB" veya "9292" uygulaması indir – toplu taşıma saatleri için!
+                    </div>
+                </div>
+
+                <div class="transport-card">
+                    <div class="transport-header">
+                        <span class="transport-emoji">🇧🇪</span>
+                        <h3>Brüksel</h3>
+                    </div>
+                    <div class="transport-items">
+                        <div class="transport-item">
+                            <div class="transport-icon">🚇</div>
+                            <div>
+                                <div class="transport-name">Metro, Tram ve Otobüs</div>
+                                <div class="transport-desc">STIB/MIVB işletir. Tek bilet €2.10, 10'lu kart çok daha ucuz.</div>
+                            </div>
+                        </div>
+                        <div class="transport-item">
+                            <div class="transport-icon">🎫</div>
+                            <div>
+                                <div class="transport-name">24 Saatlik Bilet</div>
+                                <div class="transport-desc">€7.50 – Tüm toplu taşıma sınırsız. Pratik seçenek!</div>
+                            </div>
+                        </div>
+                        <div class="transport-item">
+                            <div class="transport-icon">🚶</div>
+                            <div>
+                                <div class="transport-name">Yürüyerek</div>
+                                <div class="transport-desc">Merkez yürüme mesafesinde! Grand Place, Atomium daha uzak, tram al.</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="transport-app">
+                        <strong>📱 Uygulama:</strong> "STIB/MIVB" uygulaması – gerçek zamanlı sefer bilgisi!
+                    </div>
+                </div>
+
+                <div class="transport-card featured-transport">
+                    <div class="transport-header">
+                        <span class="transport-emoji">🇫🇷</span>
+                        <h3>Paris ⭐ En Önemli</h3>
+                    </div>
+                    <div class="transport-items">
+                        <div class="transport-item">
+                            <div class="transport-icon">🚇</div>
+                            <div>
+                                <div class="transport-name">Métro (16 Hat)</div>
+                                <div class="transport-desc">En pratik ulaşım! Her yer birbirine bağlı. Hat 1, 4, 6 en çok kullanılanlar.</div>
+                            </div>
+                        </div>
+                        <div class="transport-item">
+                            <div class="transport-icon">🎫</div>
+                            <div>
+                                <div class="transport-name">Navigo Easy Kart</div>
+                                <div class="transport-desc">€2 kart + t+ bilet yükle (€2.15/tek). En pratik seçenek!</div>
+                            </div>
+                        </div>
+                        <div class="transport-item">
+                            <div class="transport-icon">🚌</div>
+                            <div>
+                                <div class="transport-name">Otobüs</div>
+                                <div class="transport-desc">Daha yavaş ama şehri görmek için güzel. 72 hattı Eyfel'den geçer!</div>
+                            </div>
+                        </div>
+                        <div class="transport-item">
+                            <div class="transport-icon">🛺</div>
+                            <div>
+                                <div class="transport-name">Batobus (Nehir Otobüsü)</div>
+                                <div class="transport-desc">Seine üzerinde nehir otobüsü. Günlük bilet €25. Tur yerine kullanılabilir.</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="transport-warning">
+                        ⚠️ <strong>Dikkat:</strong> Gece 01:00'dan sonra Metro kapanır! Noctilien (gece otobüsü) veya Uber kullan.
+                    </div>
+                    <div class="transport-app">
+                        <strong>📱 Uygulama:</strong> "RATP" uygulaması şart! Metro haritası ve saatleri için.
+                    </div>
+                </div>
+
+                <div class="transport-card">
+                    <div class="transport-header">
+                        <span class="transport-emoji">🇱🇺</span>
+                        <h3>Lüksemburg 🆓</h3>
+                    </div>
+                    <div class="transport-items">
+                        <div class="transport-item">
+                            <div class="transport-icon">🎉</div>
+                            <div>
+                                <div class="transport-name">Ücretsiz Toplu Taşıma!</div>
+                                <div class="transport-desc">Lüksemburg'da tüm otobüs, tram ve tren ÜCRETSİZ! Dünyada nadir bir şehir.</div>
+                            </div>
+                        </div>
+                        <div class="transport-item">
+                            <div class="transport-icon">🚌</div>
+                            <div>
+                                <div class="transport-name">City Bus</div>
+                                <div class="transport-desc">Şehir içinde otobüsler sık geliyor. Merkez çok yürüme mesafesinde.</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="transport-app">
+                        <strong>📱 Uygulama:</strong> "Luxembourg Public Transport" uygulaması!
+                    </div>
+                </div>
+
+                <div class="transport-card">
+                    <div class="transport-header">
+                        <span class="transport-emoji">🇩🇪</span>
+                        <h3>Düsseldorf</h3>
+                    </div>
+                    <div class="transport-items">
+                        <div class="transport-item">
+                            <div class="transport-icon">🚇</div>
+                            <div>
+                                <div class="transport-name">U-Bahn & S-Bahn</div>
+                                <div class="transport-desc">Çok düzenli ve dakik! Tek bilet €3, günlük kart €8 civarı.</div>
+                            </div>
+                        </div>
+                        <div class="transport-item">
+                            <div class="transport-icon">🚊</div>
+                            <div>
+                                <div class="transport-name">Tram</div>
+                                <div class="transport-desc">Altstadt'a gitmek için en kolay. Duraklar çok sık.</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="transport-app">
+                        <strong>📱 Uygulama:</strong> "Rheinbahn" veya "DB Navigator" uygulaması!
+                    </div>
+                </div>
+
+                <div class="transport-card info-transport">
+                    <div class="transport-header">
+                        <span class="transport-emoji">📱</span>
+                        <h3>Genel Ulaşım İpuçları</h3>
+                    </div>
+                    <div class="transport-items">
+                        <div class="transport-item">
+                            <div class="transport-icon">🗺️</div>
+                            <div>
+                                <div class="transport-name">Google Maps – Toplu Taşıma</div>
+                                <div class="transport-desc">Her şehirde çalışır! "Transit" modunu seç, sana en iyi rotayı gösterir.</div>
+                            </div>
+                        </div>
+                        <div class="transport-item">
+                            <div class="transport-icon">🚖</div>
+                            <div>
+                                <div class="transport-name">Uber & Bolt</div>
+                                <div class="transport-desc">Gece veya yorgun olunca kullan. Taksiye göre çok daha ucuz!</div>
+                            </div>
+                        </div>
+                        <div class="transport-item">
+                            <div class="transport-icon">📶</div>
+                            <div>
+                                <div class="transport-name">Roaming / Yerel SIM</div>
+                                <div class="transport-desc">Türk operatörlerinin Avrupa paketi al. Yoksa havalimanında SIM kartı al!</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Travel Tips Section -->
+    <section class="section section-dark" id="ipuclari">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">✨ Hazırlık</span>
+                <h2 class="section-title">Seyahat İpuçları & Hazırlık Listesi</h2>
+                <p class="section-desc">Avrupa'ya gitmeden önce bilmen gerekenler</p>
+            </div>
+
+            <div class="tips-grid">
+                <div class="tips-category">
+                    <h3 class="tips-title">💼 Bavul Hazırlığı</h3>
+                    <div class="checklist">
+                        <label class="check-item"><input type="checkbox"> Pasaport (geçerlilik en az 6 ay kalmış)</label>
+                        <label class="check-item"><input type="checkbox"> Schengen Vizesi</label>
+                        <label class="check-item"><input type="checkbox"> Uçak bileti çıktısı</label>
+                        <label class="check-item"><input type="checkbox"> Sağlık sigortası (Avrupa kapsamlı)</label>
+                        <label class="check-item"><input type="checkbox"> Euro nakit (en az 200€)</label>
+                        <label class="check-item"><input type="checkbox"> Banka kartı (Visa/Mastercard)</label>
+                        <label class="check-item"><input type="checkbox"> Telefon şarj aleti + Avrupa adaptör</label>
+                        <label class="check-item"><input type="checkbox"> Powerbank</label>
+                        <label class="check-item"><input type="checkbox"> Hafif yağmurluk (Avrupa'da yağmur olabilir)</label>
+                        <label class="check-item"><input type="checkbox"> Yürüyüş ayakkabısı (çok yürüyeceksin!)</label>
+                        <label class="check-item"><input type="checkbox"> Küçük valiz / sırt çantası (günlük kullanım)</label>
+                    </div>
+                </div>
+
+                <div class="tips-category">
+                    <h3 class="tips-title">📱 Telefona İndirilecek Uygulamalar</h3>
+                    <div class="checklist">
+                        <label class="check-item"><input type="checkbox"> Google Maps (offline harita indir!)</label>
+                        <label class="check-item"><input type="checkbox"> Uber veya Bolt (taksi)</label>
+                        <label class="check-item"><input type="checkbox"> DeepL Translator (çeviri)</label>
+                        <label class="check-item"><input type="checkbox"> HalalSquare (helal yemek bulucu)</label>
+                        <label class="check-item"><input type="checkbox"> Too Good To Go (ucuz yemek)</label>
+                        <label class="check-item"><input type="checkbox"> WhatsApp (rehberle iletişim)</label>
+                        <label class="check-item"><input type="checkbox"> XE Currency (para çevirici)</label>
+                        <label class="check-item"><input type="checkbox"> Klook (aktivite biletleri)</label>
+                    </div>
+                </div>
+
+                <div class="tips-category">
+                    <h3 class="tips-title">💡 Bilmesi Gerekenler</h3>
+                    <div class="tips-list">
+                        <div class="tip-item">
+                            <span class="tip-dot">💶</span>
+                            <div><strong>Para birimi:</strong> 5 ülkede de Euro (€) geçerli!</div>
+                        </div>
+                        <div class="tip-item">
+                            <span class="tip-dot">🕐</span>
+                            <div><strong>Saat farkı:</strong> Türkiye'den 1 saat geri (yaz saatinde)</div>
+                        </div>
+                        <div class="tip-item">
+                            <span class="tip-dot">🌡️</span>
+                            <div><strong>Hava:</strong> Temmuz'da 20-28°C. Yağmur olabilir, hafif mont al</div>
+                        </div>
+                        <div class="tip-item">
+                            <span class="tip-dot">📸</span>
+                            <div><strong>Fotoğraf:</strong> Eiffel gece gösterisi her saat başı (22:00'a kadar)</div>
+                        </div>
+                        <div class="tip-item">
+                            <span class="tip-dot">🎒</span>
+                            <div><strong>Güvenlik:</strong> Kalabalık yerlerde çantana dikkat! Kapkaç yaygın</div>
+                        </div>
+                        <div class="tip-item">
+                            <span class="tip-dot">💳</span>
+                            <div><strong>Kart:</strong> Her yerde kart geçiyor, nakit çok az lazım</div>
+                        </div>
+                        <div class="tip-item">
+                            <span class="tip-dot">🚰</span>
+                            <div><strong>Su:</strong> Çeşme suyu içilebilir tüm ülkelerde!</div>
+                        </div>
+                        <div class="tip-item">
+                            <span class="tip-dot">🛁</span>
+                            <div><strong>Lavabo:</strong> Ücretli olabilir (€0.50-1). Bozuk euro hazırla!</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tips-category">
+                    <h3 class="tips-title">🚨 Acil Durum Numaraları</h3>
+                    <div class="emergency-grid">
+                        <div class="emergency-item">
+                            <div class="emergency-number">112</div>
+                            <div class="emergency-label">Genel Acil (Tüm AB)</div>
+                        </div>
+                        <div class="emergency-item">
+                            <div class="emergency-number">17</div>
+                            <div class="emergency-label">Polis (Fransa)</div>
+                        </div>
+                        <div class="emergency-item">
+                            <div class="emergency-number">100</div>
+                            <div class="emergency-label">Ambulans (Hollanda)</div>
+                        </div>
+                        <div class="emergency-item">
+                            <div class="emergency-number">101</div>
+                            <div class="emergency-label">Polis (Hollanda)</div>
+                        </div>
+                        <div class="emergency-item phone-full">
+                            <div class="emergency-number">+90 212 315 40 00</div>
+                            <div class="emergency-label">🇹🇷 TC Büyükelçilik (Paris)</div>
+                        </div>
+                        <div class="emergency-item phone-full">
+                            <div class="emergency-number">+31 70 360 14 22</div>
+                            <div class="emergency-label">🇹🇷 TC Büyükelçilik (Hollanda)</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Love Note Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="heart-container">
+                <div class="heart">💕</div>
+                <div class="heart-ring"></div>
+            </div>
+            <h2 class="footer-title">İyi Tatiller Canım! 🌹</h2>
+            <p class="footer-msg">Bu siteyi sana özel hazırladım ki hiç zorlanmayasın. Her şehirde güvende ve mutlu olasın. Çok özleyeceğim ama biliyorum harika bir tur geçireceksin! 🌍✈️</p>
+            <div class="footer-love">
+                <span>Seni çok seviyorum</span>
+                <span class="love-heart">❤️</span>
+            </div>
+            <div class="footer-info">
+                <p>Tur: <a href="https://www.tatilsepeti.com/buyuk-benelux-paris-almanya-turu-tr-166699" target="_blank">Büyük Benelüx - Paris - Almanya Turu</a></p>
+                <p>Tarih: 12 Temmuz – 19 Temmuz 2026</p>
+            </div>
+        </div>
+        <div class="footer-waves">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,60 C150,100 350,0 600,60 C850,120 1050,20 1200,60 L1200,120 L0,120 Z" fill="rgba(255,255,255,0.05)"/>
+            </svg>
+        </div>
+        <div class="footer-credit">
+            <span>💻 Manitan</span>
+            <span class="credit-heart">❤️</span>
+            <span>Aşkon tarafından hazırlanmıştır</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
